@@ -1,6 +1,6 @@
 cask "lerolero" do
-  version "0.3.8"
-  sha256 "f5223ad00f5a84f8b5becb08f13e9fd9494dc02920b5858ccee5052be83d2c97"
+  version "0.4.0"
+  sha256 "ba07f407ca6dcebf26ae40277f125d629c8387b574ce7a10d7f3ea9f2293531c"
 
   url "https://app.unflat.studio/lerolero/tauri/LeroLero-#{version}.dmg"
   name "LeroLero"
